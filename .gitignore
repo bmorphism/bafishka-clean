@@ -1,0 +1,79 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+*.pdb
+Cargo.lock
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets and API keys
+*.key
+*.pem
+*.p12
+.env
+.env.*
+!.env.example
+secrets/
+keys/
+tokens/
+auth/
+credentials/
+
+# MCP configuration files with secrets
+.mcp.json
+mcp.json
+*mcp*.json
+*.mcp.json
+
+# Log files
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+.tmp/
+.temp/
+
+# Cache directories
+.cache/
+cache/
+
+# Node modules (if using JS/TS tooling)
+node_modules/
+
+# Python cache (if using Python tooling)
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# macOS specific
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows specific
+*.exe
+*.msi
+*.msm
+*.msp
+*.lnk
+
+# Linux specific
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*

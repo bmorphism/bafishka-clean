@@ -1,0 +1,36 @@
+[package]
+name = "bafishka"
+version = "0.1.0"
+edition = "2021"
+authors = ["Barton <barton@ies>"]
+description = "Monadic Steel-SCI integration with category theory and world-class SRFI performance"
+license = "MIT"
+repository = "https://github.com/bmorphism/bafishka"
+
+[lib]
+name = "bafishka"
+path = "src/lib.rs"
+
+[[bin]]
+name = "bf"
+path = "src/bin/bf.rs"
+
+[dependencies]
+serde_json = "1.0"
+thiserror = "1.0"
+clap = { version = "4.0", features = ["derive"] }
+regex = "1.0"
+im = "15.1"
+bumpalo = { version = "3.14", features = ["collections"] }
+ahash = "0.8"
+log = "0.4"
+
+[profile.release]
+lto = true
+codegen-units = 1
+panic = "abort"
+opt-level = 3
+
+[profile.dev]
+opt-level = 0
+debug = true
